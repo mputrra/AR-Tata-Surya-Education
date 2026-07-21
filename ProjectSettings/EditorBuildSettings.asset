@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MenuUtama.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/Petunjuk.unity
+    guid: d392f5cc104c8ca4692a9785a5926371
+  - enabled: 1
+    path: Assets/Scenes/Quiz.unity
+    guid: f18021122f411114d92b5f2dc8e50f5d
+  - enabled: 1
+    path: Assets/Scenes/Kategori.unity
+    guid: 83f1bd5e3ad08cd44a5166f5adccea4f
+  - enabled: 1
+    path: Assets/Scenes/AR_Bumi.unity
+    guid: f681ab4a6d2274b448c522d93ea9c430
+  - enabled: 1
+    path: Assets/Scenes/AR_Jupiter.unity
+    guid: 35ccaa3bb08852540a0342e51bcbd67d
+  - enabled: 1
+    path: Assets/Scenes/AR_Mars.unity
+    guid: 3a01d2616004240458d46ed24ef8ed2a
+  - enabled: 1
+    path: Assets/Scenes/AR_Matahari.unity
+    guid: 34e78da88b5dfd943851922ac64174aa
+  - enabled: 1
+    path: Assets/Scenes/AR_Merkurius.unity
+    guid: 7690e5181a7932f468fa59b19ffa6129
+  - enabled: 1
+    path: Assets/Scenes/AR_Neptunus.unity
+    guid: f7cddd4def1e20244bba92786edb7806
+  - enabled: 1
+    path: Assets/Scenes/AR_Saturnus.unity
+    guid: 3fca4d657392a134d9f7f3ae3bcc1a44
+  - enabled: 1
+    path: Assets/Scenes/AR_Uranus.unity
+    guid: 3be593ae2418fbc4faced738d69660b5
+  - enabled: 1
+    path: Assets/Scenes/AR_Venus.unity
+    guid: b5ae819a9d70510428b1b73b8af6de5a
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 30b5682491fff21428b8e1c64db0227a, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: a2dbe098d2cd2a94d9380d4fad24ad15, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 00d02208c005ba84a8cb25bbd3b244b9, type: 2}
+    com.unity.xr.magicleap.magic_leap_settings: {fileID: 11400000, guid: e36bb54ab338cb6499fcdcde45e84990, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 9be437e891fac7641b357f8a40c86e5e, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: a6b6779a8796bce4b8650151e19d116f, type: 2}
